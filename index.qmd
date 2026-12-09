@@ -189,7 +189,7 @@ There are many concerns related to the impact of AI on sciety including environm
 - [AI's Hidden Workers](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6443000)
 - ['AI Is African Intelligence': The Workers Who Train AI Are Fighting Back](https://www.404media.co/ai-is-african-intelligence-the-workers-who-train-ai-are-fighting-back/)
 
-- Using AI for scientific work and writing can [erode trust](https://www.sciencedirect.com/science/article/pii/S0048733326002234) in the scientific enterprise.
+- Using AI for scientific work and writing can [erode trust](https://www.sciencedirect.com/science/article/pii/S0048733326002234) in the scientific enterprise @Bretter2026.
 
 For more information check out this presentation: [CCCIF Preconference AI workshop: AI for Cancer Center Community Outreach and Engagement (COE)](https://docs.google.com/presentation/d/1SSAsaE_R_SJqafv3GZYfQDh40idFBVF4uCoBOgGnBtQ/edit?usp=sharing)
 
