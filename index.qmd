@@ -169,7 +169,7 @@ AI use can pose extra security risks, decrease collaboration and understanding, 
 
 ### Impacts on Society
 
-There are many concerns related to the impact of AI on sciety including environmental impact, bias,less  awareness of how information was sourced, less credit to original authors and creators, risks to data privacy, harmful practices to people involved in testing, and the potential for more erosion of trust in the scientific enterprise.  
+There are many concerns related to the impact of AI on society including: environmental impact, bias, less awareness of how information was sourced, less credit to original authors and creators, risks to data privacy, harmful practices to people involved in testing, and the potential for more erosion of trust in the scientific enterprise.  
 
 ::: {.callout-note collapse="true" icon="false"}
 ### Learn More
