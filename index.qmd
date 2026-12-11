@@ -170,7 +170,7 @@ There are many concerns related to the impact of AI on society including: enviro
 
 - **Environmental cost**: An [MIT analysis of energy use](https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/) found that 10 prompts to make an image, 3 attempts to make a video, and 15 general prompts may be equivalent to running the microwave for 3.5 hours or riding an electric bike for 100 miles @O-Donnell2025. We should be judicious about using AI when it is most helpful and attempt to use the best prompts initially. Using tools that we download locally can be much more energy efficient. Using tools with a [high AI energy score](https://huggingface.co/spaces/AIEnergyScore/Leaderboard) can help encourage developers to use better practices @AIEnergyScore. You can track usage with [Offset AI](https://www.offsetai.app/).
 
-- **Inherent bias**: AI tools are inherently biased because the training material for most tools was essentially the internet - consider output with this lens and include requests for consideration of bias in your prompts.
+- **Inherent bias**: AI tools are trained on the internet, and thus contain inherent bias. Consider output with this lens and include requests for consideration of bias in your prompts.
 
 - **Transparency**: It can be unclear what data was used to train tools. Using tools with a [high transparency index](https://crfm.stanford.edu/fmti/December-2025/index.html) helps push developers to be more transparent @Wan2025.
 
