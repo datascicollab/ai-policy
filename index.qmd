@@ -172,7 +172,7 @@ There are many concerns related to the impact of AI on society including: enviro
 
 - **Transparency**: It can be unclear what data was used to train tools. Using tools with a [high transparency index](https://crfm.stanford.edu/fmti/December-2025/index.html) helps push developers to be more transparent @Wan2025.
 
-- **Impact on intellectual and artistic works**: LLMs are trained using data (e.g., paywalled articles, copyrighted art) and rarely credit the original author [@is_ai_theft]. Former freelance artistic tasks may be outsourced to AI, limiting the creative workforce.
+- **Impact on intellectual and artistic works**: LLMs are trained using licensed data (e.g., paywalled articles, copyrighted art) and rarely credit the original author [@is_ai_theft]. Former freelance artistic tasks may be outsourced to AI, limiting the creative workforce.
 
 - **Privacy cost**: Training data may also include user data that many users expect to have been kept private (such as email inboxes, or private GitHub repositories).
 
