@@ -9,8 +9,10 @@ csl: cell.csl
 
 We must abide by all Hutch, NIH, and journal required policies. As a research group, we also share additional considerations and guidelines below. Please note that this policy will change as AI technology evolves and other regulations and policies that we must follow are updated. 
 
+*For our lab-specific guidelines, when we refer to AI, we mean generative or agentic AI.* 
+
 ::: {.callout-note collapse="true" icon="false"}
-## AI Definitions
+## Additional AI Definitions
 
 From [Fred Hutch Information Security](https://fredhutch-fhccinstitutional.policystat.com/policy/21605638/latest/#autoid-y47am):
 
