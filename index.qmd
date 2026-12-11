@@ -218,7 +218,7 @@ _See [this cheatsheet for information about everyday AI uses](https://www.ottrpr
 
 ❌ Never paste private information into a commercial public AI tool, as this information will likely be kept by the tool developer and could be leaked to other users.
 
-❌ Do not use AI to write from scratch for our edcuation resources. It is important that our resources be authentic to help gain trust from learners. We want to offer something beyond what AI could offer.
+❌ Do not use AI to write from scratch for our education resources. It is important that our resources be authentic to help gain trust from learners. We want to offer something beyond what AI could offer.
 
 ❌ Do not use code, references, writing, etc. produced by AI without checking it.
 
