@@ -42,7 +42,7 @@ Fred Hutch prioritizes responsible AI use that upholds scientific **validity, in
 - Conducting outside employment, private consulting, commercial activities, or political campaigning using institutional resources.
 
 ::: {.callout-note collapse="true" icon="false"}
-### Hutch AI Policy Links
+### Hutch AI Policy Links 
 
 - [Use of Artificial Intelligence](https://fredhutch-fhccinstitutional.policystat.com/policy/21605638/latest/)
 
