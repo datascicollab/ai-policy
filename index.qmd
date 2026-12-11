@@ -146,14 +146,6 @@ AI use can pose extra security risks, decrease collaboration and understanding, 
     
 - Using AI can inhibit and/or collaboration through resource debt. From Storey 2026, _"Technical debt refers to problems in the code layer; cognitive debt refers to erosion of shared understanding across a team over time; and intent debt refers to a lack of externalized goals, constraints, and rationale that both humans and AI systems need to work safely and efficiently with the codebase."_ [@storey2026]. This could include introducing bugs, obscuring decision making, removing context, and creating more work for your colleagues [@Baolin2026;@storey2026]. For example, a verbose pull request can add unnecessary code and create extra work for the reviewer.
 
-- Use of AI can slow our progress and capacity for collaboration by:
-
-  - Creating a lack of awareness for the source of our information
-
-  - Obscuring how decisions were made
-
-  - Can increase tech debt in terms of understanding how our tools work
-
 - Our group relies on credibility to create trusted resources:
 
   - We must be good examples of the practices we preach
