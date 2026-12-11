@@ -196,6 +196,8 @@ For more information check out this presentation: [CCCIF Preconference AI worksh
 
 ✅ Track when you use AI and what you use it for (including the tool and version), as we will need to acknowledge that. See [this attribution toolkit](https://aiattribution.github.io/) for how to acknowledge usage. This includes usage for writing code, editing writing, or anything that might impact the reproduction or integrity of your research.
 
+✅ Use AI to help you polish writing rather than for writing from scratch or organizing your ideas. (It currently seems to struggle with weighing the priortiziation of multiple ideas at once)
+
 ✅ Always check any citations, code, and/or text output by AI.
 
 ✅ Always rerun code outside of any AI tools to ensure that it is reproducible. 
@@ -215,6 +217,8 @@ _See [this cheatsheet for information about everyday AI uses](https://www.ottrpr
 #### Don't
 
 ❌ Never paste private information into a commercial public AI tool, as this information will likely be kept by the tool developer and could be leaked to other users.
+
+❌ Do not use AI to write from scratch for our edcuation resources. It is important that our resources sounds authentic to help gain trust from learners.
 
 ❌ Do not use code, references, writing, etc. produced by AI without checking it.
 
