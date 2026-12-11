@@ -196,7 +196,7 @@ For more information check out this presentation: [CCCIF Preconference AI worksh
 
 ✅ Track when you use AI and what you use it for (including the tool and version), as we will need to acknowledge that. See [this attribution toolkit](https://aiattribution.github.io/) for how to acknowledge usage. This includes usage for writing code, editing writing, or anything that might impact the reproduction or integrity of your research.
 
-✅ Use AI to help you polish writing rather than for writing from scratch or organizing your ideas. (It currently seems to struggle with weighing the priortiziation of multiple ideas at once.)
+✅ Use AI to help you polish writing rather than for writing from scratch or organizing your ideas. (It currently seems to struggle with weighing the prioritization of multiple ideas at once.)
 
 ✅ Always check any citations, code, and/or text output by AI.
 
