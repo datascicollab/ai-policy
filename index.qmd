@@ -174,7 +174,7 @@ There are many concerns related to the impact of AI on society including: enviro
 
 - **Impact on intellectual and artistic works**: LLMs are trained using licensed data (e.g., paywalled articles, copyrighted art) and rarely credit the original author [@is_ai_theft]. Former freelance artistic tasks may be outsourced to AI, limiting the creative workforce.
 
-- **Privacy cost**: Training data may also include user data that many users expect to have been kept private (such as email inboxes, or private GitHub repositories).
+- **Privacy cost**: AI is trained on data many users expect to be private (such as email inboxes, or private GitHub repositories).
 
 - **Social cost**: Models are fine-tuned on human feedback data, referred to as reinforcement learning from human feedback (RLHF). This includes examples of violence, sexual abuse, and hate speech categorized by human workers. From @Oliver2024, “OpenAI outsourced labor for this task to workers in Kenya, paying \<\$2 per hour for the identification of harmful text samples. Some workers were made physically ill by these images and descriptions of violence and abuse… outsourcing is a common practice for training AI models that need large sets of labeled data, presenting a social and ethical cost largely unseen by end users.”
 
