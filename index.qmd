@@ -9,8 +9,10 @@ csl: cell.csl
 
 We must abide by all Hutch, NIH, and journal required policies. As a research group, we also share additional considerations and guidelines below. Please note that this policy will change as AI technology evolves and other regulations and policies that we must follow are updated. 
 
+*For our lab-specific guidelines, when we refer to AI, we mean [generative or agentic artificial intelligence](https://mitsloan.mit.edu/ideas-made-to-matter/agentic-ai-explained).* 
+
 ::: {.callout-note collapse="true" icon="false"}
-## AI Definitions
+## Additional AI Definitions
 
 From [Fred Hutch Information Security](https://fredhutch-fhccinstitutional.policystat.com/policy/21605638/latest/#autoid-y47am):
 
@@ -40,7 +42,7 @@ Fred Hutch prioritizes responsible AI use that upholds scientific **validity, in
 - Conducting outside employment, private consulting, commercial activities, or political campaigning using institutional resources.
 
 ::: {.callout-note collapse="true" icon="false"}
-### Hutch AI Policy Links
+### Hutch AI Policy Links 
 
 - [Use of Artificial Intelligence](https://fredhutch-fhccinstitutional.policystat.com/policy/21605638/latest/)
 
@@ -168,15 +170,15 @@ There are many concerns related to the impact of AI on society including: enviro
 
 - **Environmental cost**: An [MIT analysis of energy use](https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/) found that 10 prompts to make an image, 3 attempts to make a video, and 15 general prompts may be equivalent to running the microwave for 3.5 hours or riding an electric bike for 100 miles @O-Donnell2025. We should be judicious about using AI when it is most helpful and attempt to use the best prompts initially. Using tools that we download locally can be much more energy efficient. Using tools with a [high AI energy score](https://huggingface.co/spaces/AIEnergyScore/Leaderboard) can help encourage developers to use better practices @AIEnergyScore. You can track usage with [Offset AI](https://www.offsetai.app/).
 
-- **Inherent bias**: AI tools are inherently biased because the training material for most tools was essentially the internet - consider output with this lens and include requests for consideration of bias in your prompts.
+- **Inherent bias**: AI tools are trained on the internet, and thus contain inherent bias. Consider output with this lens and include requests for consideration of bias in your prompts.
 
-- **Transparency**: It can be unclear what data was used to train tools. Using tools with a [high transparency index](https://crfm.stanford.edu/fmti/December-2025/index.html) helps push developers to be more transparent @Wan2025.
+- **Transparency**: AI tools vary in their disclosure of training data sources. Using tools with a [high transparency index](https://crfm.stanford.edu/fmti/December-2025/index.html) helps push developers to be more transparent @Wan2025.
 
-- **Impact on intellectual and artistic works**: LLMs are trained using licensed data (e.g., paywalled articles, copyrighted art) and rarely credit the original author [@is_ai_theft]. Former freelance artistic tasks may be outsourced to AI, limiting the creative workforce.
+- **Impact on intellectual and artistic works**: AI training may include licensed data (e.g., paywalled articles, copyrighted art) without crediting the original author [@is_ai_theft]. Former freelance artistic tasks may be outsourced to AI, limiting the creative workforce.
 
 - **Privacy cost**: AI is trained on data many users expect to be private (such as email inboxes, or private GitHub repositories).
 
-- **Social cost**: Models are fine-tuned on human feedback data, referred to as reinforcement learning from human feedback (RLHF). This includes examples of violence, sexual abuse, and hate speech categorized by human workers. From @Oliver2024, “OpenAI outsourced labor for this task to workers in Kenya, paying \<\$2 per hour for the identification of harmful text samples. Some workers were made physically ill by these images and descriptions of violence and abuse… outsourcing is a common practice for training AI models that need large sets of labeled data, presenting a social and ethical cost largely unseen by end users.”
+- **Social cost**: AI models are fine-tuned on human feedback data, referred to as reinforcement learning from human feedback (RLHF). This includes examples of violence, sexual abuse, and hate speech categorized by human workers. From @Oliver2024, “OpenAI outsourced labor for this task to workers in Kenya, paying \<\$2 per hour for the identification of harmful text samples. Some workers were made physically ill by these images and descriptions of violence and abuse… outsourcing is a common practice for training AI models that need large sets of labeled data, presenting a social and ethical cost largely unseen by end users.”
 
     - [AI's Hidden Workers](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6443000)
     - ['AI Is African Intelligence': The Workers Who Train AI Are Fighting Back](https://www.404media.co/ai-is-african-intelligence-the-workers-who-train-ai-are-fighting-back/)
@@ -193,6 +195,8 @@ For more information check out this presentation: [CCCIF Preconference AI worksh
 #### Do
 
 ✅ Track when you use AI and what you use it for (including the tool and version), as we will need to acknowledge that. See [this attribution toolkit](https://aiattribution.github.io/) for how to acknowledge usage. This includes usage for writing code, editing writing, or anything that might impact the reproduction or integrity of your research.
+
+✅ Use AI to help you polish writing rather than for writing from scratch or organizing your ideas. (It currently seems to struggle with weighing the prioritization of multiple ideas at once.)
 
 ✅ Always check any citations, code, and/or text output by AI.
 
@@ -213,6 +217,8 @@ _See [this cheatsheet for information about everyday AI uses](https://www.ottrpr
 #### Don't
 
 ❌ Never paste private information into a commercial public AI tool, as this information will likely be kept by the tool developer and could be leaked to other users.
+
+❌ Do not use AI to write from scratch for our education resources. It is important that our resources be authentic to help gain trust from learners. We want to offer something beyond what AI could offer.
 
 ❌ Do not use code, references, writing, etc. produced by AI without checking it.
 
