@@ -333,4 +333,4 @@ This policy draws from the following:
 
 ## Review
 
-This Policy is reviewed at \[cadence\] and as suggestions arise from community input.
+This Policy is reviewed every 3 months and as suggestions arise from lab and community input.
